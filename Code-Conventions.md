@@ -1,6 +1,6 @@
 # Code Conventions
 
-Omschrijf hier zoveel moegelijk code conventions met voorbeelden:
+Omschrijf hier zoveel mogelijk code conventions met voorbeelden:
 
 ```
 //Zorgd dat je daar code blocks bij gebruikt
