@@ -3,7 +3,7 @@
 Omschrijf hier zoveel mogelijk code conventions met voorbeelden:
 
 ```
-//Zorgd dat je daar code blocks bij gebruikt
+//Zorg dat je daar code blocks bij gebruikt
 
 ```
 
