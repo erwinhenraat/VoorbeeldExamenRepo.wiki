@@ -1,6 +1,6 @@
 # Notulen
 
-Zet hier de notulen van jullie:
+Zet hier de notulen van alle:
 * Sprint planningen
 * Sprint refinements
 * Daily scrums
