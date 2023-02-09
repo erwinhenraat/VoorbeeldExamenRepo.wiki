@@ -1,6 +1,6 @@
-# Welcome to the VoorbeeldExamenRepo wiki!
+# Voorbeeld Examen wiki!
 
-**Hier vind je de volgende producten:**
+**Hier vind je de links naar de volgende producten:**
 
 * [Functioneel Ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Functioneel-Ontwerp)
 * [Technisch ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Technisch-Ontwerp)
