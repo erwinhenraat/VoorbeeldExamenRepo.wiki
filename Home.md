@@ -9,3 +9,4 @@
 * [Gitflow van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Gitflow)
 * [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
 * [Agile planning](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Agile-Planning)
+* [Test footage](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Testfootage)
